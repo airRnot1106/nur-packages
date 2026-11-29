@@ -26,7 +26,7 @@ buildGoModule (finalAttrs: {
 
   plantuml-core = fetchurl {
     url = "https://github.com/plantuml/plantuml/releases/download/snapshot/js-plantuml-SNAPSHOT.zip";
-    hash = "sha256-8HJPIqE96OPUoQKZCkjCDEnSXwHCCc51hTd37egAnS8=";
+    hash = "sha256-zCsIrEfRSKEa/x2V+PPMifD0lK6hv2pMvJtMMPCdOe0=";
   };
 
   frontend = stdenv.mkDerivation (frontendAttrs: {
@@ -62,7 +62,7 @@ buildGoModule (finalAttrs: {
       mkdir -p public/plantuml
       unzip -o ${finalAttrs.plantuml-core} plantuml.js viz-global.js -d public/plantuml
       substituteInPlace public/plantuml/plantuml.js \
-        --replace-fail '4096.0' '65536.0'
+        --replace-fail '.maxSvgSize: -1' '.maxSvgSize: 65536'
 
       substituteInPlace vite.config.ts \
         --replace-fail '"../static/dist"' '"dist"'
