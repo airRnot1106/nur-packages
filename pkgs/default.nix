@@ -6,6 +6,7 @@ pkgs.lib.makeScope pkgs.newScope (self: {
   ghasec = self.callPackage ./ghasec { };
   home-manager-prune = self.callPackage ./home-manager-prune { };
   jev-lint = self.callPackage ./jev-lint { };
+  karukan = self.callPackage ./karukan { };
   moine = self.callPackage ./moine { };
   pumlv = self.callPackage ./pumlv { };
   stylelint-language-server = self.callPackage ./stylelint-language-server { };
