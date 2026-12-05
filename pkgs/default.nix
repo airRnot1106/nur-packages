@@ -10,6 +10,7 @@ pkgs.lib.makeScope pkgs.newScope (self: {
   pumlv = self.callPackage ./pumlv { };
   stylelint-language-server = self.callPackage ./stylelint-language-server { };
   suiko = self.callPackage ./suiko { };
+  sweet-ime = self.callPackage ./sweet-ime { };
   textlint-filter-rule-comments = self.callPackage ./textlint-filter-rule-comments { };
   textlint-rule-preset-ai-writing = self.callPackage ./textlint-rule-preset-ai-writing { };
   textlint-rule-preset-japanese = self.callPackage ./textlint-rule-preset-japanese { };
