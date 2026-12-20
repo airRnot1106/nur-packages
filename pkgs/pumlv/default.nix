@@ -26,7 +26,7 @@ buildGoModule (finalAttrs: {
 
   plantuml-core = fetchurl {
     url = "https://github.com/plantuml/plantuml/releases/download/snapshot/js-plantuml-SNAPSHOT.zip";
-    hash = "sha256-zCsIrEfRSKEa/x2V+PPMifD0lK6hv2pMvJtMMPCdOe0=";
+    hash = "sha256-deBONbuF/i9z9UrDs7OIqcUQXRzAkey4CJZEhx9ND94=";
   };
 
   frontend = stdenv.mkDerivation (frontendAttrs: {
