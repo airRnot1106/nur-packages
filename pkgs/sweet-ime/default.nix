@@ -36,16 +36,16 @@ let
 in
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "sweet-ime";
-  version = "1.5.0";
+  version = "2.4.0";
 
   src = fetchFromGitHub {
     owner = "frost-1256";
     repo = "sweet-ime";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-Degd2bdYO3QNq2PNI33rXhwUKkJWiVfo5QTVjv1xjaE=";
+    hash = "sha256-+eICbzQQa5GzT9EZUFw9FAl2puVsIp+MHuLpobn3hpY=";
   };
 
-  cargoHash = "sha256-9fv5TGq3NgQAo2R6tfnzS6dDZ5FNKp7tDIrDDTx0sO0=";
+  cargoHash = "sha256-b8WOO4tfKmv3SzpkT9DA5QBJkYatM7HiURAKdWvQc5k=";
 
   cargoBuildFlags = [
     "-p"
